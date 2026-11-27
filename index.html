@@ -1,0 +1,829 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#321b16">
+  <meta name="description" content="Mazachoc: tradición mexicana, un toque de chocolate.">
+  <title>Mazachoc | Tradición mexicana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-top">
+    <a class="brand" href="#inicio" data-go="inicio" aria-label="Mazachoc, inicio">
+      <span class="brand-mark">M</span>
+      <span class="brand-copy">
+        <strong>MAZACHOC</strong>
+        <small data-i18n="tagline">Tradición mexicana, un toque de chocolate</small>
+      </span>
+    </a>
+
+    <div class="header-actions">
+      <select id="languageSelect" aria-label="Idioma">
+        <option value="es">ES</option>
+        <option value="en">EN</option>
+        <option value="ca">CA</option>
+      </select>
+      <button class="help-button" id="chatToggle" type="button">
+        <span>✧</span> <span data-i18n="help">¿Necesitas ayuda?</span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="main-nav" aria-label="Navegación principal">
+    <button class="nav-button active" data-section="inicio" data-i18n="home">Inicio</button>
+    <button class="nav-button" data-section="nosotros" data-i18n="about">Nosotros</button>
+    <button class="nav-button" data-section="productos" data-i18n="products">Productos</button>
+    <button class="nav-button" data-section="exportacion" data-i18n="export">Exportación</button>
+    <button class="nav-button" data-section="creadores" data-i18n="creators">Creadores</button>
+    <button class="nav-button" data-section="contacto" data-i18n="contact">Contacto</button>
+    <button class="nav-button" data-section="mas-informacion">Más información</button>
+  </nav>
+</header>
+
+<main>
+  <!-- INICIO -->
+  <section id="inicio" class="page-section active-section">
+    <div class="hero">
+      <div class="hero-content">
+        <span class="eyebrow" data-i18n="heroEyebrow">EL SABOR DE MÉXICO</span>
+        <h1 data-i18n="heroTitle">Un clásico mexicano,<br><em>ahora con chocolate.</em></h1>
+        <p data-i18n="heroText">Descubre una nueva forma de disfrutar el tradicional mazapán de cacahuate, combinado con el delicioso sabor del chocolate.</p>
+        <button class="gold-button" data-go="productos" data-i18n="discover">Descubrir productos</button>
+        <div class="hero-note"><span>✦</span> <span data-i18n="heroNote">Hecho para disfrutar cada momento</span></div>
+      </div>
+      <div class="hero-visual">
+  <div class="hero-image-frame">
+    <img src="assets/mazachoc-inicio.jpg" alt="Mazachoc, mazapán de cacahuate cubierto de chocolate">
+  </div>
+
+  <span class="hero-stamp">M<br><small>MAZACHOC</small></span>
+
+  <span class="decor decor-one">✧</span>
+  <span class="decor decor-two">✦</span>
+</div>
+    </div>
+
+    <div class="benefits-strip">
+      <div><span>✧</span><p data-i18n="benefitOne">Inspiración mexicana</p></div>
+      <div><span>✦</span><p data-i18n="benefitTwo">Dos sabores especiales</p></div>
+      <div><span>✧</span><p data-i18n="benefitThree">Presentaciones para compartir</p></div>
+    </div>
+
+    <div class="welcome-section">
+      <span class="eyebrow">MAZACHOC</span>
+      <h2 data-i18n="welcomeTitle">Un detalle que conquista el paladar</h2>
+      <p data-i18n="welcomeText">La tradición mexicana encuentra un nuevo estilo en cada presentación.</p>
+      <button class="text-button" data-go="nosotros" data-i18n="knowUs">Conoce nuestra historia →</button>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section id="nosotros" class="page-section" hidden>
+    <div class="section-heading">
+      <button class="back-home" data-section="inicio" data-i18n="back">← Volver al inicio</button>
+      <span class="eyebrow" data-i18n="essence">NUESTRA ESENCIA</span>
+      <h2 data-i18n="aboutTitle">Conoce nuestra marca</h2>
+      <p data-i18n="aboutIntro">Una propuesta que une tradición, sabor y creatividad.</p>
+    </div>
+
+    <div class="story-panel">
+      <div class="story-monogram">M</div>
+      <div>
+        <span class="eyebrow">NUESTRA IDEA</span>
+        <h3 data-i18n="storyTitle">Una tradición con un nuevo toque</h3>
+        <p data-i18n="storyText">Mazachoc nace de la idea de darle un giro especial al tradicional mazapán de cacahuate, presentándolo en forma de flor de cuatro pétalos y acompañado de una deliciosa cubierta de chocolate.</p>
+      </div>
+    </div>
+
+    <div class="info-grid">
+      <article class="info-card">
+        <span class="card-symbol">✧</span>
+        <h3 data-i18n="mission">Misión</h3>
+        <p data-i18n="missionText">Ofrecer un dulce mexicano de calidad que combine tradición y creatividad, llevando su sabor a nuevos mercados nacionales e internacionales.</p>
+      </article>
+      <article class="info-card">
+        <span class="card-symbol">✦</span>
+        <h3 data-i18n="vision">Visión</h3>
+        <p data-i18n="visionText">Convertirnos en una marca reconocida por compartir el sabor de México a través de productos únicos, llegando a clientes en México y España.</p>
+      </article>
+      <article class="info-card">
+        <span class="card-symbol">❋</span>
+        <h3 data-i18n="values">Nuestros valores</h3>
+        <p data-i18n="valuesText">Calidad, creatividad, compromiso y pasión por compartir una experiencia dulce inspirada en México.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PRODUCTOS -->
+  <section id="productos" class="page-section" hidden>
+    <div class="section-heading">
+      <button class="back-home" data-section="inicio" data-i18n="back">← Volver al inicio</button>
+      <span class="eyebrow" data-i18n="selection">NUESTRA SELECCIÓN</span>
+      <h2 data-i18n="productTitle">Productos Mazachoc</h2>
+      <p data-i18n="productIntro">Elige tu presentación y disfruta tu sabor favorito.</p>
+    </div>
+
+    <div class="product-toolbar">
+      <div>
+        <span class="toolbar-label" data-i18n="currencyLabel">Mostrar precios en:</span>
+        <select id="currencySelect" aria-label="Moneda">
+          <option value="MXN">MXN · Peso mexicano</option>
+          <option value="USD">USD · Dólar</option>
+          <option value="EUR">EUR · Euro</option>
+        </select>
+      </div>
+      <span class="flavor-note" data-i18n="flavorNote">Elige entre chocolate con leche o chocolate blanco.</span>
+    </div>
+
+    <div class="products-grid">
+      <article class="product-card">
+        <div class="product-image">
+          <img src="assets/mazachoc-individual.jpg" alt="Mazachoc individual">
+          <span class="image-tag" data-i18n="forYou">PARA DISFRUTAR</span>
+        </div>
+        <div class="product-card-content">
+          <span class="product-kicker">01 / MAZACHOC</span>
+          <h3 data-i18n="individual">Presentación individual</h3>
+          <p data-i18n="individualDesc">Una pequeña delicia para cualquier momento.</p>
+          <strong class="product-price" data-presentation-price="individual">$25.00 MXN</strong>
+          <label for="flavor-individual" data-i18n="chooseFlavor">Elige tu sabor</label>
+          <select id="flavor-individual" class="flavor-select">
+            <option value="intenso" data-i18n="intense">Cacahuate Intenso</option>
+            <option value="suave" data-i18n="soft">Cacahuate Suave</option>
+          </select>
+          <button class="gold-button add-flavor-button" data-presentation="individual" data-select="flavor-individual" data-i18n="addCart">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card featured-product">
+        <div class="featured-ribbon" data-i18n="favorite">FAVORITO</div>
+        <div class="product-image">
+          <img src="assets/mazachoc-caja3.jpg" alt="Caja de tres Mazachoc">
+          <span class="image-tag" data-i18n="share">PARA COMPARTIR</span>
+        </div>
+        <div class="product-card-content">
+          <span class="product-kicker">02 / MAZACHOC</span>
+          <h3 data-i18n="box3">Caja de 3 piezas</h3>
+          <p data-i18n="box3Desc">Tres momentos dulces en una sola caja.</p>
+          <strong class="product-price" data-presentation-price="box3">$70.00 MXN</strong>
+          <label for="flavor-box3" data-i18n="chooseFlavor">Elige tu sabor</label>
+          <select id="flavor-box3" class="flavor-select">
+            <option value="intenso" data-i18n="intense">Cacahuate Intenso</option>
+            <option value="suave" data-i18n="soft">Cacahuate Suave</option>
+          </select>
+          <button class="gold-button add-flavor-button" data-presentation="box3" data-select="flavor-box3" data-i18n="addCart">Agregar al carrito</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image">
+          <img src="assets/mazachoc-caja6.jpg" alt="Caja de seis Mazachoc">
+          <span class="image-tag" data-i18n="special">UNA EXPERIENCIA ESPECIAL</span>
+        </div>
+        <div class="product-card-content">
+          <span class="product-kicker">03 / MAZACHOC</span>
+          <h3 data-i18n="box6">Caja de 6 piezas</h3>
+          <p data-i18n="box6Desc">Una presentación ideal para compartir.</p>
+          <strong class="product-price" data-presentation-price="box6">$145.00 MXN</strong>
+          <label for="flavor-box6" data-i18n="chooseFlavor">Elige tu sabor</label>
+          <select id="flavor-box6" class="flavor-select">
+            <option value="intenso" data-i18n="intense">Cacahuate Intenso</option>
+            <option value="suave" data-i18n="soft">Cacahuate Suave</option>
+          </select>
+          <button class="gold-button add-flavor-button" data-presentation="box6" data-select="flavor-box6" data-i18n="addCart">Agregar al carrito</button>
+        </div>
+      </article>
+    </div>
+
+    <div class="cart-panel" id="cartPanel">
+      <div class="cart-heading">
+        <div>
+          <span class="eyebrow" data-i18n="yourSelection">TU SELECCIÓN</span>
+          <h3 data-i18n="yourCart">Tu carrito</h3>
+        </div>
+        <span class="cart-heading-icon">♧</span>
+      </div>
+      <div id="cartContents"></div>
+      <div class="cart-total-line">
+        <span data-i18n="total">Total</span>
+        <strong id="cartPanelTotal">$0.00 MXN</strong>
+      </div>
+      <p class="delivery-date" id="cartDeliveryDate"></p>
+      <button id="goToCheckout" class="gold-button full-button" data-i18n="checkout">Continuar con la compra</button>
+    </div>
+  </section>
+
+  <!-- EXPORTACIÓN -->
+  <section id="exportacion" class="page-section" hidden>
+    <div class="section-heading">
+      <button class="back-home" data-section="inicio" data-i18n="back">← Volver al inicio</button>
+      <span class="eyebrow" data-i18n="worldFlavor">SABOR SIN FRONTERAS</span>
+      <h2 data-i18n="exportTitle">De México para el mundo</h2>
+      <p data-i18n="exportIntro">Compartimos una propuesta mexicana con clientes nacionales e internacionales.</p>
+    </div>
+
+    <div class="export-banner">
+      <div>
+        <span class="eyebrow" data-i18n="ourRoute">NUESTRA RUTA</span>
+        <h3>México <span>✧</span> España</h3>
+        <p data-i18n="exportBannerText">Una propuesta mexicana que busca llegar a nuevos paladares.</p>
+      </div>
+      <div class="export-seal">M<br><small>MX → ES</small></div>
+    </div>
+
+    <div class="info-grid">
+      <article class="info-card"><span class="card-symbol">⌖</span><h3 data-i18n="origin">Origen</h3><p>Ciudad Juárez, Chihuahua, México.</p></article>
+      <article class="info-card"><span class="card-symbol">✧</span><h3 data-i18n="destination">Destino</h3><p>España.</p></article>
+      <article class="info-card"><span class="card-symbol">✦</span><h3>Incoterm</h3><p>DAP (Entregado en lugar).</p></article>
+      <article class="info-card"><span class="card-symbol">❋</span><h3 data-i18n="delivery">Entrega</h3><p data-i18n="shippingText">El tiempo y costo de envío internacional están pendientes de confirmación.</p></article>
+    </div>
+  </section>
+
+  <!-- CREADORES -->
+  <section id="creadores" class="page-section" hidden>
+    <div class="section-heading">
+      <button class="back-home" data-section="inicio" data-i18n="back">← Volver al inicio</button>
+      <span class="eyebrow" data-i18n="creatorEyebrow">EL EQUIPO MAZACHOC</span>
+      <h2 data-i18n="creatorsTitle">Nuestros creadores</h2>
+      <p data-i18n="creatorsIntro">Con creatividad, dedicación y trabajo en equipo, damos vida a Mazachoc.</p>
+    </div>
+
+    <div class="creators-grid">
+      <article class="creator-card"><span>01</span><div class="creator-initial">B</div><h3>Nuñez Valtierrez Brissa Jacqueline</h3><small>MAZACHOC TEAM</small></article>
+      <article class="creator-card"><span>02</span><div class="creator-initial">M</div><h3>Nava Cepeda Maria Fernanda</h3><small>MAZACHOC TEAM</small></article>
+      <article class="creator-card"><span>03</span><div class="creator-initial">B</div><h3>Leon Zaragoza Brayan Gabriel</h3><small>MAZACHOC TEAM</small></article>
+      <article class="creator-card"><span>04</span><div class="creator-initial">D</div><h3>Rosales Beltran Dulce Lizbeth</h3><small>MAZACHOC TEAM</small></article>
+      <article class="creator-card"><span>05</span><div class="creator-initial">A</div><h3>Juarez Galindio Andrea</h3><small>MAZACHOC TEAM</small></article>
+      <article class="creator-card"><span>06</span><div class="creator-initial">V</div><h3>Moreno Sifuentes Valeria</h3><small>MAZACHOC TEAM</small></article>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="page-section" hidden>
+    <div class="section-heading">
+      <button class="back-home" data-section="inicio" data-i18n="back">← Volver al inicio</button>
+      <span class="eyebrow" data-i18n="hereForYou">ESTAMOS PARA TI</span>
+      <h2 data-i18n="contactTitle">Contacto</h2>
+      <p data-i18n="contactIntro">Gracias por conocer Mazachoc. Nos encantará saber de ti.</p>
+    </div>
+
+    <div class="contact-layout">
+      <div class="contact-card">
+        <div class="brand-mark contact-mark">M</div>
+        <span class="eyebrow">MAZACHOC</span>
+        <h3 data-i18n="contactMessage">Un gusto compartir nuestro sabor contigo.</h3>
+        <p data-i18n="tagline">Tradición mexicana, un toque de chocolate</p>
+      </div>
+      <div class="contact-details">
+        <div><span>✉</span><p><small>EMAIL</small><a href="mailto:Mazachocmexicano@gmail.com">Mazachocmexicano@gmail.com</a></p></div>
+        <div><span>☎</span><p><small>TELÉFONO</small><a href="tel:6562399500">6562399500</a></p></div>
+        <div><span>◎</span><p><small>INSTAGRAM</small><a href="https://www.instagram.com/Mazachoc.06/" target="_blank" rel="noopener">Mazachoc.06</a></p></div>
+        <div><span>f</span><p><small>FACEBOOK</small><a href="https://www.facebook.com/" target="_blank" rel="noopener">Mazachoc.06</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINALIZAR COMPRA -->
+  <section id="checkout" class="page-section checkout-section" hidden>
+    <div class="section-heading">
+      <button class="back-home" data-section="productos" data-i18n="backProducts">← Volver a productos</button>
+      <span class="eyebrow" data-i18n="yourOrder">TU PEDIDO</span>
+      <h2 data-i18n="finishPurchase">Finalizar compra</h2>
+      <p data-i18n="checkoutIntro">Completa tus datos para finalizar tu pedido de demostración.</p>
+    </div>
+
+    <div class="checkout-layout">
+      <div class="checkout-form">
+        <h3 data-i18n="deliveryData">Datos de entrega</h3>
+        <label for="buyerName" data-i18n="fullName">Nombre completo</label>
+        <input id="buyerName" type="text" placeholder="Tu nombre" autocomplete="name">
+        <label for="buyerEmail" data-i18n="email">Correo electrónico</label>
+        <input id="buyerEmail" type="email" placeholder="correo@ejemplo.com" autocomplete="email">
+        <label for="buyerCountry" data-i18n="country">País</label>
+        <input id="buyerCountry" type="text" placeholder="País de entrega" autocomplete="country-name">
+
+        <h3 class="payment-heading" data-i18n="paymentMethod">Método de pago</h3>
+        <div class="payment-options">
+          <label><input type="radio" name="paymentMethod" value="card"><span>▣</span><span data-i18n="card">Tarjeta</span></label>
+          <label><input type="radio" name="paymentMethod" value="bank"><span>⌂</span><span data-i18n="bank">Transferencia bancaria</span></label>
+          <label><input type="radio" name="paymentMethod" value="paypal"><span>◈</span>PayPal</label>
+          <label><input type="radio" name="paymentMethod" value="bizum"><span>◇</span>Bizum</label>
+        </div>
+
+        <div id="paymentDetails" class="payment-details"></div>
+        <p class="demo-note" data-i18n="demoNote">Demostración escolar: no se realizan cobros reales ni se procesan datos bancarios.</p>
+        <p id="paymentMessage" class="form-message" role="alert"></p>
+        <button id="payButton" class="gold-button full-button" type="button" data-i18n="confirmPurchase">Confirmar compra</button>
+      </div>
+
+      <aside class="order-summary">
+        <span class="eyebrow" data-i18n="summary">RESUMEN</span>
+        <h3 data-i18n="yourCart">Tu carrito</h3>
+        <div id="cartItems"></div>
+        <div class="cart-total-line"><span data-i18n="total">Total</span><strong id="cartTotal">$0.00 MXN</strong></div>
+        <p id="checkoutDeliveryDate" class="delivery-date"></p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       APARTADOS ADICIONALES - MAZACHOC
+       ========================================== -->
+
+  <!-- GOOGLE TRENDS -->
+  <section id="investigacion-mercado" class="page-section extra-section" hidden>
+   
+    <div class="extra-grid">
+
+      <!-- RECTÁNGULO DE MÉXICO -->
+      <article class="extra-card">
+        <span class="eyebrow">MÉXICO</span>
+        <h3>Mercado de origen</h3>
+        <p>El mazapán es un dulce tradicional y conocido en México. Los consumidores tienen mayor familiaridad con el mazapán de cacahuate, por lo que Mazachoc busca destacar con su cubierta de chocolate y su presentación en forma de flor.</p>
+
+        <a class="gold-button extra-link"
+           href="https://trends.google.com/trends/explore?date=today%205-y&geo=MX&q=mazapan"
+           target="_blank"
+           rel="noopener">
+          Consultar México
+        </a>
+      </article>
+
+      <!-- RECTÁNGULO DE ESPAÑA -->
+      <article class="extra-card">
+        <span class="eyebrow">ESPAÑA</span>
+        <h3>Mercado de destino</h3>
+        <p>En España el mazapán se relaciona principalmente con productos tradicionales, especialmente en temporadas festivas. Mazachoc busca ofrecer una alternativa diferente al combinar mazapán de cacahuate mexicano con chocolate.</p>
+
+        <a class="gold-button extra-link"
+           href="https://trends.google.com/trends/explore?date=today%205-y&geo=ES&q=mazapan"
+           target="_blank"
+           rel="noopener">
+          Consultar España
+        </a>
+      </article>
+
+    </div>
+
+    <!-- RECTÁNGULO LARGO DEBAJO -->
+    <div class="extra-card">
+      <h3>Comparación de interés en Google Trends</h3>
+      <p>Google Trends permite comparar qué tanto buscan los usuarios el término “mazapán” en México y España. Los resultados se muestran mediante valores relativos de 0 a 100, donde 100 representa el mayor nivel de interés dentro del periodo seleccionado.</p>
+      <p>Para realizar una comparación adecuada, se debe seleccionar el mismo periodo en ambos países y utilizar el mismo término de búsqueda.</p>
+      <p class="extra-note">Esta herramienta muestra interés de búsqueda, no ventas ni el número exacto de consumidores. Los resultados pueden cambiar según las fechas y los filtros utilizados.</p>
+    </div>
+  </section>
+
+  <!-- BENCHMARKING -->
+  <section id="benchmarking" class="page-section extra-section" hidden>
+    <div class="section-heading">
+      <button class="back-home" data-section="inicio">← Volver al inicio</button>
+      <span class="eyebrow">ANÁLISIS DE COMPETENCIA</span>
+      <h2>Benchmarking internacional</h2>
+      <p>Comparación de dos productos internacionales relacionados con el chocolate y los dulces de frutos secos.</p>
+    </div>
+
+
+<div class="extra-grid">
+
+  <article class="extra-card">
+    <span class="eyebrow">COMPETIDOR 01 · ESPAÑA</span>
+    <h3>Delaviuda</h3>
+    <p>Empresa española dedicada a la elaboración de mazapanes, turrones, chocolates y productos de confitería.</p>
+    <p><strong>Mercado:</strong> España y otros países.</p>
+    <p><strong>Diferenciación:</strong> Tradición y variedad de productos dulces.</p>
+    <a href="https://www.delaviuda.com/" target="_blank" rel="noopener">Sitio oficial</a>
+  </article>
+
+  <article class="extra-card">
+    <span class="eyebrow">COMPETIDOR 02 · ESPAÑA</span>
+    <h3>Mazapanes Barroso</h3>
+    <p>Empresa de Toledo que elabora mazapán artesanal y productos tradicionales.</p>
+    <p><strong>Mercado:</strong> España.</p>
+    <p><strong>Diferenciación:</strong> Elaboración artesanal y tradición mazapanera.</p>
+    <a href="https://mazapanesbarroso.com/" target="_blank" rel="noopener">Sitio oficial</a>
+  </article>
+
+  <article class="extra-card">
+    <span class="eyebrow">COMPETIDOR 03 · MÉXICO</span>
+    <h3>De la Rosa</h3>
+    <p>Marca mexicana conocida por su mazapán de cacahuate. También comercializa presentaciones con chocolate.</p>
+    <p><strong>Mercado:</strong> México.</p>
+    <p><strong>Diferenciación:</strong> Reconocimiento de marca y variedad de presentaciones.</p>
+    <a href="https://dulcesdelarosa.com.mx/" target="_blank" rel="noopener">Sitio oficial</a>
+  </article>
+
+  <article class="extra-card">
+    <span class="eyebrow">COMPETIDOR 04 · MÉXICO</span>
+    <h3>Mazapanes Toledo</h3>
+    <p>Empresa mexicana de dulces de mazapán y productos artesanales, con opciones de mazapán con chocolate.</p>
+    <p><strong>Mercado:</strong> México.</p>
+    <p><strong>Diferenciación:</strong> Variedad de figuras y productos de almendra con chocolate.</p>
+    <a href="https://mazapanestoledo.com.mx/" target="_blank" rel="noopener">Sitio oficial</a>
+  </article>
+
+</div>
+
+<div class="extra-card">
+  <h3>Conclusión del benchmarking</h3>
+  <p>Mazachoc busca diferenciarse de sus competidores al combinar mazapán de cacahuate mexicano con chocolate, una presentación en forma de flor de cuatro pétalos y diferentes tamaños para disfrutar o compartir. Los competidores de España destacan por la tradición del mazapán de almendra, mientras que en México existe una mayor familiaridad con el mazapán de cacahuate.</p>
+</div>
+
+  </section>
+
+  <!-- FICHA TÉCNICA -->
+  <section id="ficha-tecnica" class="page-section extra-section" hidden>
+    <div class="section-heading">
+      <button class="back-home" data-section="inicio">← Volver al inicio</button>
+      <span class="eyebrow">INFORMACIÓN DEL PRODUCTO</span>
+      <h2>Ficha técnica de Mazachoc</h2>
+      <p>Características generales del producto y sus presentaciones.</p>
+    </div>
+
+    <div class="extra-card">
+      <div class="technical-header">
+        <h3>Mazachoc</h3>
+        <span class="technical-tag">Producto mexicano</span>
+      </div>
+      <p>Producto elaborado a base de mazapán de cacahuate con cubierta de chocolate, presentado en forma de flor de cuatro pétalos.</p>
+      <div class="technical-table-wrap">
+        <table class="technical-table">
+          <tbody>
+            <tr><th>Nombre comercial</th><td>Mazachoc</td></tr>
+            <tr><th>Composición propuesta</th><td>80% mazapán de cacahuate y 20% chocolate</td></tr>
+            <tr><th>Forma</th><td>Flor de cuatro pétalos</td></tr>
+            <tr><th>Variedad intensa</th><td>Mazapán de cacahuate con chocolate con leche</td></tr>
+            <tr><th>Variedad suave</th><td>Mazapán de cacahuate con chocolate blanco</td></tr>
+            <tr><th>Ingrediente alergénico principal</th><td>Cacahuate</td></tr>
+            <tr><th>Conservación propuesta</th><td>En lugar fresco, seco y protegido del calor</td></tr>
+            <tr><th>Vida útil estimada</th><td>90 días, pendiente de pruebas y validación</td></tr>
+            <tr><th>Origen</th><td>Ciudad Juárez, Chihuahua, México</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="extra-card">
+      <h3>Presentaciones comerciales</h3>
+      <div class="technical-table-wrap">
+        <table class="technical-table">
+          <thead>
+            <tr><th>Presentación</th><th>Piezas</th><th>Peso total</th><th>Dimensiones aproximadas</th><th>Precio MXN</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Individual</td><td>1</td><td>35 g</td><td>6 × 6 × 2 cm</td><td>$25.00</td></tr>
+            <tr><td>Caja pequeña</td><td>3</td><td>105 g</td><td>12 × 8 × 4 cm</td><td>$70.00</td></tr>
+            <tr><td>Caja grande</td><td>6</td><td>210 g</td><td>16 × 12 × 4 cm</td><td>$145.00</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="extra-note">Los pesos y dimensiones son datos de referencia del proyecto. Deben comprobarse con el producto y empaque finales.</p>
+      <p class="extra-note">Contiene cacahuate. Los posibles alérgenos adicionales dependen de la composición y del proveedor del chocolate; deben revisarse las etiquetas y fichas de ingredientes.</p>
+    </div>
+  </section>
+
+  <!-- PRECIOS INTERNACIONALES -->
+  <section id="precios-internacionales" class="page-section extra-section" hidden>
+    <div class="section-heading">
+      <button class="back-home" data-section="inicio">← Volver al inicio</button>
+      <span class="eyebrow">PRECIOS INTERNACIONALES</span>
+      <h2>Precios en distintas monedas</h2>
+      <p>Consulta los precios de Mazachoc en pesos mexicanos, dólares y euros.</p>
+    </div>
+
+    <div class="extra-card">
+      <label for="extraCurrency">Selecciona la moneda</label>
+      <select id="extraCurrency" class="extra-select">
+        <option value="MXN">Peso mexicano (MXN)</option>
+        <option value="USD">Dólar estadounidense (USD)</option>
+        <option value="EUR">Euro (EUR)</option>
+      </select>
+      <div class="technical-table-wrap">
+        <table class="technical-table">
+          <thead><tr><th>Presentación</th><th>Precio convertido</th></tr></thead>
+          <tbody>
+            <tr><td>Individual</td><td id="extraPriceIndividual">$25.00 MXN</td></tr>
+            <tr><td>Caja de 3</td><td id="extraPriceBox3">$70.00 MXN</td></tr>
+            <tr><td>Caja de 6</td><td id="extraPriceBox6">$145.00 MXN</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="extra-note">Conversión aproximada con los tipos de cambio de demostración configurados en la página. No son cotizaciones en tiempo real ni precios finales de exportación.</p>
+    </div>
+  </section>
+
+<!-- CLASIFICACIÓN ARANCELARIA -->
+<section id="clasificacion-arancelaria" class="page-section extra-section" hidden>
+  <div class="section-heading">
+    <button class="back-home" data-section="mas-informacion">← Volver a Más información</button>
+    <span class="eyebrow">COMERCIO EXTERIOR · TIGIE</span>
+    <h2>Fracción arancelaria de Mazachoc</h2>
+    <p>Identificación arancelaria del producto.</p>
+  </div>
+
+  <div class="extra-card">
+    <span class="technical-tag">CLASIFICACIÓN ARANCELARIA · TIGIE</span>
+    <h3>Fracción arancelaria de Mazachoc</h3>
+    <p>Mazachoc es un mazapán de cacahuate con cubierta de chocolate, presentado en forma de flor de cuatro pétalos.</p>
+
+    <div class="technical-table-wrap">
+      <table class="technical-table">
+        <tbody>
+          <tr><th>Sección</th><td>IV – Productos de las industrias alimentarias</td></tr>
+          <tr><th>Capítulo</th><td>18 – Cacao y sus preparaciones</td></tr>
+          <tr><th>Partida</th><td>1806 – Chocolate y demás preparaciones alimenticias que contengan cacao</td></tr>
+          <tr><th>Subpartida</th><td>1806.90 – Los demás</td></tr>
+          <tr><th>Fracción arancelaria</th><td>1806.90.99 – Los demás</td></tr>
+          <tr><th>NICO</th><td>99 – Los demás</td></tr>
+          <tr><th>Código completo</th><td><strong>1806.90.99 99</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p><strong>Fundamento:</strong> Partida 18.06 de la TIGIE, que comprende chocolate y demás preparaciones alimenticias que contengan cacao.</p>
+
+    <a href="https://www.snice.gob.mx/" target="_blank" rel="noopener" class="gold-button extra-link">
+      Consultar la LIGIE oficial
+    </a>
+
+    <p class="extra-note">
+      La clasificación debe confirmarse considerando la composición del producto, el porcentaje de chocolate y las reglas legales aplicables antes de realizar una operación comercial.
+    </p>
+  </div>
+</section>
+
+  <!-- COSTOS LOGÍSTICOS -->
+  <section id="costos-logisticos" class="page-section extra-section" hidden>
+    <div class="section-heading">
+      <button class="back-home" data-section="inicio">← Volver al inicio</button>
+      <span class="eyebrow">OPERACIÓN INTERNACIONAL</span>
+      <h2>Tabla y cálculo logístico</h2>
+      <p>Simulación académica de costos para un envío de Mazachoc desde México hacia España.</p>
+    </div>
+
+    <div class="extra-card">
+      <h3>Calculadora de costos estimados</h3>
+      <label for="logisticQuantity">Cantidad de cajas de 6 piezas</label>
+      <input class="extra-input" id="logisticQuantity" type="number" min="1" value="10">
+      <label for="logisticProductCost">Costo estimado del producto por caja (MXN)</label>
+      <input class="extra-input" id="logisticProductCost" type="number" min="0" step="0.01" value="100">
+      <label for="logisticTransport">Transporte internacional estimado (MXN)</label>
+      <input class="extra-input" id="logisticTransport" type="number" min="0" step="0.01" value="3500">
+      <label for="logisticInsurance">Seguro estimado (MXN)</label>
+      <input class="extra-input" id="logisticInsurance" type="number" min="0" step="0.01" value="300">
+      <button class="gold-button" id="calculateLogistics" type="button">Calcular costo estimado</button>
+      <div class="logistics-result" id="logisticsResult" aria-live="polite">
+        <p>Completa los datos y calcula el costo de referencia.</p>
+      </div>
+      <p class="extra-note">Ejercicio académico con cantidades ilustrativas, no representa una cotización de transportista. No incluye importes aduaneros, impuestos de importación ni gastos extraordinarios.</p>
+    </div>
+
+    <div class="extra-card">
+      <h3>Elementos de la operación</h3>
+      <div class="technical-table-wrap">
+        <table class="technical-table">
+          <thead><tr><th>Concepto</th><th>Descripción</th></tr></thead>
+          <tbody>
+            <tr><td>Origen</td><td>Ciudad Juárez, Chihuahua, México</td></tr>
+            <tr><td>Destino</td><td>España; domicilio exacto por confirmar</td></tr>
+            <tr><td>Embalaje</td><td>Cajas de producto protegidas para transporte</td></tr>
+            <tr><td>Transporte</td><td>Por cotizar con proveedor logístico</td></tr>
+            <tr><td>Seguro</td><td>Por cotizar según mercancía y trayecto</td></tr>
+            <tr><td>Documentación</td><td>Factura comercial, lista de empaque y documentos aplicables</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- INCOTERM DAP -->
+  <section id="incoterm-dap" class="page-section extra-section" hidden>
+    <div class="section-heading">
+      <button class="back-home" data-section="inicio">← Volver al inicio</button>
+      <span class="eyebrow">TÉRMINOS INTERNACIONALES</span>
+      <h2>Incoterm DAP</h2>
+      <p>Delivered at Place · Entregado en lugar.</p>
+    </div>
+    <div class="extra-card">
+      <h3>¿Cómo funciona DAP?</h3>
+      <p>Con el Incoterm DAP, el vendedor organiza y asume los costos y riesgos del transporte hasta poner la mercancía a disposición del comprador en el lugar de destino acordado, lista para descargar.</p>
+      <div class="extra-grid">
+        <article class="extra-card inner-card">
+          <h3>Responsabilidades del vendedor</h3>
+          <ul>
+            <li>Preparar y embalar la mercancía.</li>
+            <li>Realizar los trámites de exportación que correspondan.</li>
+            <li>Contratar y pagar el transporte hasta el lugar acordado.</li>
+            <li>Asumir el riesgo durante el trayecto hasta la entrega pactada.</li>
+          </ul>
+        </article>
+        <article class="extra-card inner-card">
+          <h3>Responsabilidades del comprador</h3>
+          <ul>
+            <li>Realizar los trámites de importación.</li>
+            <li>Pagar aranceles, impuestos y cargos de importación aplicables.</li>
+            <li>Recibir y descargar la mercancía.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="extra-note">Para Mazachoc se propone DAP, sujeto a acordar una dirección concreta en España. El Incoterm no determina por sí solo el precio del transporte ni sustituye los requisitos sanitarios o de importación.</p>
+    </div>
+  </section>
+
+  <!-- GARANTÍAS Y DEVOLUCIONES -->
+  <section id="garantias" class="page-section extra-section" hidden>
+    <div class="section-heading">
+      <button class="back-home" data-section="inicio">← Volver al inicio</button>
+      <span class="eyebrow">COMPROMISO MAZACHOC</span>
+      <h2>Garantías y devoluciones</h2>
+      <p>Atención al cliente y procedimiento para reportar incidencias.</p>
+    </div>
+    <div class="extra-grid">
+      <article class="extra-card">
+        <h3>Calidad del producto</h3>
+        <p>Nos comprometemos a presentar información clara sobre los ingredientes, la variedad elegida y las características del producto. Cualquier defecto o daño debe reportarse para su revisión.</p>
+      </article>
+      <article class="extra-card">
+        <h3>Producto dañado</h3>
+        <p>Si el pedido llega dañado, el cliente deberá conservar el empaque y enviar fotografías del producto y del paquete para evaluar el caso.</p>
+      </article>
+      <article class="extra-card">
+        <h3>Pedido incorrecto</h3>
+        <p>Si se recibe una presentación o variedad diferente a la solicitada, se deberá contactar al equipo para revisar la incidencia y proponer una solución.</p>
+      </article>
+      <article class="extra-card">
+        <h3>Solicitud de atención</h3>
+        <p>Las solicitudes se pueden enviar al correo Mazachocmexicano@gmail.com o al teléfono 6562399500.</p>
+      </article>
+    </div>
+    <div class="extra-card">
+      <p class="extra-note">Política propuesta para el proyecto escolar. Las condiciones definitivas deberán ajustarse a la legislación de protección al consumidor aplicable en México y España. Por tratarse de alimentos, no se debe prometer una devolución automática de productos abiertos o manipulados; cada caso se revisará conforme a la normativa aplicable.</p>
+    </div>
+  </section>
+
+  <!-- AVISO DE PRIVACIDAD Y QR -->
+  <section id="privacidad" class="page-section extra-section" hidden>
+    <div class="section-heading">
+      <button class="back-home" data-section="inicio">← Volver al inicio</button>
+      <span class="eyebrow">TRANSPARENCIA Y CONTACTO</span>
+      <h2>Aviso de privacidad</h2>
+      <p>Información sobre el uso de los datos compartidos por los clientes.</p>
+    </div>
+    <div class="extra-card">
+      <h3>Tratamiento de datos personales</h3>
+      <p>Para fines de esta demostración escolar, los datos ingresados en el formulario de compra se utilizan únicamente para mostrar el funcionamiento del proceso de pedido. Esta página no procesa pagos reales ni envía los datos a un servidor.</p>
+      <p>En una operación comercial real, Mazachoc deberá informar quién es responsable del tratamiento, qué datos recopila, para qué finalidades, cómo ejercer los derechos correspondientes y los medios para consultar el aviso de privacidad integral.</p>
+      <p><strong>Contacto:</strong> Mazachocmexicano@gmail.com</p>
+      <p><strong>Teléfono:</strong> 6562399500</p>
+      <p class="extra-note">Este texto es un aviso informativo de demostración y deberá revisarse legalmente antes de utilizarse en una tienda real.</p>
+    </div>
+    <div class="extra-card qr-card">
+      <h3>Conoce y contacta a Mazachoc</h3>
+      <p>Escanea el código QR para abrir una conversación de WhatsApp con el contacto de Mazachoc.</p>
+     
+
+<img 
+  id="mazachocQR" 
+  src="assets/qr-mazachoc.png" 
+  alt="Código QR decorativo de Mazachoc" 
+  width="180" 
+  height="180" 
+  style="max-width:100%;background:#fff;padding:10px;border-radius:10px">
+
+<p>¿Necesitas más información sobre Mazachoc? Escanea nuestro código QR o haz clic en el botón de abajo.</p>
+
+<a href="https://www.google.com/search?tbm=isch&q=Snoopy" target="_blank" class="gold-button">
+  Ver más información
+</a>
+    </div>
+  </section>
+
+  <!-- MÁS INFORMACIÓN -->
+<section id="mas-informacion" class="page-section extra-section" hidden>
+  <div class="section-heading">
+    <button class="back-home" data-section="inicio">← Volver al inicio</button>
+    <span class="eyebrow">MAZACHOC</span>
+    <h2>Más información</h2>
+    <p>Conoce más sobre nuestro producto, su comercialización y nuestra propuesta internacional.</p>
+
+    <div class="more-info-language">
+      <label for="moreInfoLanguage">Seleccionar idioma / Select language / Selecciona l'idioma:</label>
+      <select id="moreInfoLanguage" class="extra-select">
+        <option value="es">🇲🇽 Español</option>
+        <option value="en">🇺🇸 English</option>
+        <option value="ca">🏴 Català</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="extra-grid">
+    <article class="extra-card">
+      <h3>Investigación de mercado</h3>
+      <p>Conoce la comparación de México y España mediante Google Trends.</p>
+<button class="gold-button" data-go="investigacion-mercado">Consultar</button>
+    </article>
+
+    <article class="extra-card">
+      <h3>Benchmarking internacional</h3>
+      <p>Conoce los productos de otras marcas internacionales.</p>
+      <button class="gold-button" data-go="benchmarking">Consultar</button>
+    </article>
+
+    <article class="extra-card">
+      <h3>Ficha técnica</h3>
+      <p>Consulta los ingredientes, características, pesos y presentaciones.</p>
+      <button class="gold-button" data-go="ficha-tecnica">Consultar</button>
+    </article>
+
+    <article class="extra-card">
+      <h3>Precios internacionales</h3>
+      <p>Consulta los precios de Mazachoc en pesos, dólares y euros.</p>
+      <button class="gold-button" data-go="precios-internacionales">Consultar</button>
+    </article>
+
+    <article class="extra-card">
+      <h3>Clasificación arancelaria</h3>
+      <p>Conoce la posible clasificación del producto para comercio exterior.</p>
+      <button class="gold-button" data-go="clasificacion-arancelaria">Consultar</button>
+    </article>
+
+    <article class="extra-card">
+      <h3>Costos logísticos</h3>
+      <p>Calcula un ejemplo de los costos de envío internacional.</p>
+      <button class="gold-button" data-go="costos-logisticos">Consultar</button>
+    </article>
+
+    <article class="extra-card">
+      <h3>Incoterm DAP</h3>
+      <p>Conoce las responsabilidades del vendedor y del comprador.</p>
+      <button class="gold-button" data-go="incoterm-dap">Consultar</button>
+    </article>
+
+    <article class="extra-card">
+      <h3>Garantías y devoluciones</h3>
+      <p>Consulta cómo atender daños, errores o inconvenientes con los pedidos.</p>
+      <button class="gold-button" data-go="garantias">Consultar</button>
+    </article>
+
+    <article class="extra-card">
+      <h3>Aviso de privacidad</h3>
+      <p>Conoce cómo se contempla el uso de los datos en esta demostración.</p>
+      <button class="gold-button" data-go="privacidad">Consultar</button>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<!-- CHAT DE AYUDA -->
+<div id="chatWindow" class="chat-window" hidden>
+  <div class="chat-header">
+    <div class="chat-avatar">M</div>
+    <div class="chat-heading-text"><strong>MAZACHOC</strong><small data-i18n="assistant">Asistente virtual</small></div>
+    <button id="chatClose" class="chat-close" type="button" aria-label="Cerrar chat">×</button>
+  </div>
+  <div class="chat-welcome"><span>✧</span><p data-i18n="chatWelcome">¡Hola! Estoy aquí para ayudarte. Pregúntame sobre nuestros productos.</p></div>
+  <div id="chatMessages" class="chat-messages" aria-live="polite"></div>
+  <div class="chat-input-area">
+    <input id="chatInput" type="text" placeholder="Escribe tu pregunta..." aria-label="Escribe tu pregunta">
+    <button id="sendChat" type="button" aria-label="Enviar mensaje">➤</button>
+  </div>
+  <small class="chat-footnote" data-i18n="chatFootnote">Asistente virtual de Mazachoc</small>
+</div>
+
+<button id="cartButton" class="floating-cart" type="button">
+  <span>♧</span><span data-i18n="myCart">Mi carrito</span><b id="cartCount">0</b>
+</button>
+
+<footer class="site-footer">
+  <div class="footer-brand">
+    <span class="footer-monogram">M</span>
+    <h3>MAZACHOC</h3>
+    <p data-i18n="tagline">Tradición mexicana, un toque de chocolate</p>
+  </div>
+  <div class="footer-bottom"><span>© 2026 MAZACHOC</span><span data-i18n="footerText">Hecho con dedicación e inspiración mexicana.</span></div>
+</footer>
+
+<!-- CONFIRMACIÓN -->
+<div id="successModal" class="modal-overlay" hidden>
+  <div class="success-modal" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+    <div class="success-icon">✓</div>
+    <span class="eyebrow">MAZACHOC</span>
+    <h2 id="successTitle" data-i18n="successTitle">¡Compra realizada!</h2>
+    <p data-i18n="successText">Tu compra de demostración se realizó correctamente.</p>
+    <p id="successDelivery" class="success-delivery"></p>
+    <p class="demo-note" data-i18n="successDemo">Recuerda: esta es una compra simulada para fines escolares.</p>
+    <button id="successClose" class="gold-button" type="button" data-i18n="accept">Aceptar</button>
+  </div>
+</div>
+
+</body>
+</html>
